@@ -1,4 +1,0 @@
-kivy
-pandas
-numpy
-plyer
